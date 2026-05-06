@@ -1,0 +1,32 @@
+{
+  "stations": [
+    {
+      "id": "powder",
+      "displayName": "粉合成区",
+      "ingredientIds": ["mifen", "laoyouchao", "suansun", "douchi", "lajiao", "luositang", "fuzhu", "layou", "lushui", "guoshao", "huasheng", "conghua", "suanzhi", "huangguasi", "lajiaoyou"],
+      "recipeIds": ["laoyoufen", "luosifen", "guilinmifen", "binyangsuanfen"],
+      "maxSlots": 1
+    },
+    {
+      "id": "pickle",
+      "displayName": "酸嘢合成区",
+      "ingredientIds": ["mangguo", "suanzhi_pickle", "lajiaofen", "tianzhi", "boluo", "yantang", "qingmugua", "meifen"],
+      "recipeIds": ["mangguosuanye", "boluosuanye", "muguasuanye"],
+      "maxSlots": 1
+    },
+    {
+      "id": "rice",
+      "displayName": "饭合成区",
+      "ingredientIds": ["nuomi", "ransezhi", "zhengzhi", "baipan", "yejiang"],
+      "recipeIds": ["wusenuomifan", "mangguonuomifan"],
+      "maxSlots": 1
+    },
+    {
+      "id": "special",
+      "displayName": "特色合成区",
+      "ingredientIds": ["chaye", "jiang", "chongpao", "mihua", "guilinggaodi", "fengmi", "peiliao", "zhuangwan", "mianhu", "xianxia", "youzha", "zhuangpan"],
+      "recipeIds": ["gongchengyoucha", "guilinggao", "beihaixiabing"],
+      "maxSlots": 1
+    }
+  ]
+}

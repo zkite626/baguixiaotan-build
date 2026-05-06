@@ -1,0 +1,40 @@
+{
+  "customers": [
+    {
+      "id": "normal",
+      "displayName": "普通客",
+      "prefabPath": "Prefabs/Customers/CustomerNormal",
+      "patienceMultiplier": 1.0,
+      "scoreMultiplier": 1.0,
+      "orderCount": 1,
+      "canRequestModifiers": false
+    },
+    {
+      "id": "rush",
+      "displayName": "急躁客",
+      "prefabPath": "Prefabs/Customers/CustomerRush",
+      "patienceMultiplier": 0.6,
+      "scoreMultiplier": 1.2,
+      "orderCount": 1,
+      "canRequestModifiers": false
+    },
+    {
+      "id": "tourist",
+      "displayName": "外地游客",
+      "prefabPath": "Prefabs/Customers/CustomerTourist",
+      "patienceMultiplier": 1.5,
+      "scoreMultiplier": 1.5,
+      "orderCount": 1,
+      "canRequestModifiers": false
+    },
+    {
+      "id": "picky",
+      "displayName": "挑剔客",
+      "prefabPath": "Prefabs/Customers/CustomerPicky",
+      "patienceMultiplier": 1.0,
+      "scoreMultiplier": 2.0,
+      "orderCount": 1,
+      "canRequestModifiers": false
+    }
+  ]
+}
