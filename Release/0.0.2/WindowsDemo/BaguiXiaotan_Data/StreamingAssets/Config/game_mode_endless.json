@@ -1,0 +1,35 @@
+{
+  "id": "endless",
+  "maxLeaveCount": 5,
+  "frontCounterSlots": 6,
+  "sameDishLimit": 2,
+  "initialSpawnInterval": 8.0,
+  "minSpawnInterval": 2.5,
+  "spawnDecayRate": 0.02,
+  "basePatienceTime": 30.0,
+  "enabledStations": ["powder", "pickle", "rice", "special"],
+  "initialRecipes": ["laoyoufen", "luosifen", "guilinmifen", "mangguosuanye", "wusenuomifan", "gongchengyoucha"],
+  "phases": [
+    {
+      "phaseId": "intro",
+      "startTime": 0,
+      "maxVisibleCustomers": 2,
+      "enabledRecipeCount": 6,
+      "spawnInterval": 8.0
+    },
+    {
+      "phaseId": "busy",
+      "startTime": 90,
+      "maxVisibleCustomers": 3,
+      "enabledRecipeCount": 9,
+      "spawnInterval": 5.0
+    },
+    {
+      "phaseId": "intense",
+      "startTime": 210,
+      "maxVisibleCustomers": 4,
+      "enabledRecipeCount": 12,
+      "spawnInterval": 3.0
+    }
+  ]
+}

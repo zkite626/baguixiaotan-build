@@ -1,0 +1,15 @@
+八桂小摊 W28 展示包核心文件 SHA256
+版本: 0.0.2
+生成时间: 2026-05-17 02:09:53
+
+e494b373a6769136d9a16cc22eb34f29e5ad138c441bf38900fef7de93bbc887       667648 bytes  WindowsDemo/BaguiXiaotan.exe
+6de272f5c781f1ca07c17f1af914d5bcc6cce51eb17678b784e9f6e15c017387     36603312 bytes  WindowsDemo/UnityPlayer.dll
+40a1dc746b890e2868fc23966c8086221895d808e7dd8d119648c257ea61fc16     75474467 bytes  Android/BaguiXiaotan.apk
+3cc15e293a0aa1f255f3110da7424bd38002cbbf344b32d36d7fab562631b2bd         5603 bytes  WebGL/index.html
+edeb92f6ff40b5809e49358e3cc4f47bea451ee5ef4dec23cd64e4b801e86465       164710 bytes  WebGL/TemplateData/favicon.ico
+2fba286dc27a53685cdd35d8547ddb77edc96ce62c681a41b3adeb81bc9e6cc6        26982 bytes  WebGL/Build/WebGL.loader.js
+15832ee8836d1840c5a2b1c3f262f9a7c2407ca5d71ed942813f0ff1f70e1072        78913 bytes  WebGL/Build/WebGL.framework.js.br
+09ac1546d35891553c03a21a95bbe87e551a06e60928f1e680792312ac84c45a     44086941 bytes  WebGL/Build/WebGL.data.br
+4ee12ce8b001fc2164589b25927a5e1dac325e982cbe43e95440464e99ae8853      7098891 bytes  WebGL/Build/WebGL.wasm.br
+7c070c8bdcc17010be1b69f14b5b7087ffb54d275f7ce05bcc44c877c668da7e         1299 bytes  README.txt
+9281700d95da07eca92473a4900b5d4ec20ca2bf741922bc6251b148383fe1dc         1057 bytes  BackupPackage/README.txt

@@ -1,0 +1,136 @@
+{
+  "recipes": [
+    {
+      "id": "laoyoufen",
+      "displayName": "南宁老友粉",
+      "stationId": "powder",
+      "region": "南宁",
+      "iconPath": "Art/Dishes/dish_laoyoufen",
+      "steps": ["mifen", "laoyouchao", "suansun", "douchi", "lajiao"],
+      "baseScore": 100,
+      "unlockStage": 1,
+      "cultureDescription": "老友粉酸辣鲜香，是南宁代表性风味，体现邕城烟火气。朋友来了，必点一碗老友粉。"
+    },
+    {
+      "id": "luosifen",
+      "displayName": "柳州螺蛳粉",
+      "stationId": "powder",
+      "region": "柳州",
+      "iconPath": "Art/Dishes/dish_luosifen",
+      "steps": ["mifen", "luositang", "suansun", "fuzhu", "layou"],
+      "baseScore": 100,
+      "unlockStage": 1,
+      "cultureDescription": "螺蛳粉以独特的酸辣臭闻名全国，是柳州的城市名片。嗦粉一时爽，一直嗦粉一直爽。"
+    },
+    {
+      "id": "guilinmifen",
+      "displayName": "桂林米粉",
+      "stationId": "powder",
+      "region": "桂林",
+      "iconPath": "Art/Dishes/dish_guilinmifen",
+      "steps": ["mifen", "lushui", "guoshao", "huasheng", "conghua"],
+      "baseScore": 100,
+      "unlockStage": 1,
+      "cultureDescription": "桂林米粉以卤水为灵魂，配锅烧、花生、葱花，是桂林人早餐的首选。"
+    },
+    {
+      "id": "binyangsuanfen",
+      "displayName": "宾阳酸粉",
+      "stationId": "powder",
+      "region": "宾阳",
+      "iconPath": "Art/Dishes/dish_binyangsuanfen",
+      "steps": ["mifen", "suanzhi", "huangguasi", "huasheng", "lajiaoyou"],
+      "baseScore": 100,
+      "unlockStage": 2,
+      "cultureDescription": "宾阳酸粉是广西宾阳县特色凉拌米粉，酸辣爽口，夏日消暑佳品。"
+    },
+    {
+      "id": "mangguosuanye",
+      "displayName": "芒果酸嘢",
+      "stationId": "pickle",
+      "region": "南宁",
+      "iconPath": "Art/Dishes/dish_mangguosuanye",
+      "steps": ["mangguo", "suanzhi_pickle", "lajiaofen", "tianzhi"],
+      "baseScore": 80,
+      "unlockStage": 1,
+      "cultureDescription": "酸嘢是南宁街头最常见的小吃，芒果酸嘢酸甜辣咸，一口上瘾。"
+    },
+    {
+      "id": "boluosuanye",
+      "displayName": "菠萝酸嘢",
+      "stationId": "pickle",
+      "region": "南宁",
+      "iconPath": "Art/Dishes/dish_boluosuanye",
+      "steps": ["boluo", "suanzhi_pickle", "lajiaofen", "yantang"],
+      "baseScore": 80,
+      "unlockStage": 2,
+      "cultureDescription": "菠萝酸嘢将热带水果与传统腌渍工艺结合，酸甜可口。"
+    },
+    {
+      "id": "muguasuanye",
+      "displayName": "木瓜酸嘢",
+      "stationId": "pickle",
+      "region": "南宁",
+      "iconPath": "Art/Dishes/dish_muguasuanye",
+      "steps": ["qingmugua", "suanzhi_pickle", "lajiaofen", "meifen"],
+      "baseScore": 80,
+      "unlockStage": 3,
+      "cultureDescription": "青木瓜酸嘢清脆爽口，撒上梅粉和辣椒粉，是南宁学生最爱的课后零食。"
+    },
+    {
+      "id": "wusenuomifan",
+      "displayName": "五色糯米饭",
+      "stationId": "rice",
+      "region": "壮族",
+      "iconPath": "Art/Dishes/dish_wusenuomifan",
+      "steps": ["nuomi", "ransezhi", "zhengzhi", "baipan"],
+      "baseScore": 120,
+      "unlockStage": 1,
+      "cultureDescription": "五色糯米饭是壮族传统美食，用枫叶、黄姜等天然植物染色，象征吉祥如意。三月三必吃。"
+    },
+    {
+      "id": "mangguonuomifan",
+      "displayName": "芒果糯米饭",
+      "stationId": "rice",
+      "region": "南宁",
+      "iconPath": "Art/Dishes/dish_mangguonuomifan",
+      "steps": ["nuomi", "yejiang", "mangguo", "baipan"],
+      "baseScore": 120,
+      "unlockStage": 2,
+      "cultureDescription": "芒果糯米饭融合东南亚风味与广西热带水果，椰香浓郁，甜糯可口。"
+    },
+    {
+      "id": "gongchengyoucha",
+      "displayName": "恭城油茶",
+      "stationId": "special",
+      "region": "恭城",
+      "iconPath": "Art/Dishes/dish_gongchengyoucha",
+      "steps": ["chaye", "jiang", "chongpao", "mihua"],
+      "baseScore": 90,
+      "unlockStage": 1,
+      "cultureDescription": "恭城油茶是瑶族传统饮品，将茶叶和姜捶碎后冲泡，配上米花，提神暖胃。"
+    },
+    {
+      "id": "guilinggao",
+      "displayName": "梧州龟苓膏",
+      "stationId": "special",
+      "region": "梧州",
+      "iconPath": "Art/Dishes/dish_guilinggao",
+      "steps": ["guilinggaodi", "fengmi", "peiliao", "zhuangwan"],
+      "baseScore": 90,
+      "unlockStage": 3,
+      "cultureDescription": "龟苓膏是梧州传统药膳甜品，清热解毒，是广西人夏日消暑圣品。"
+    },
+    {
+      "id": "beihaixiabing",
+      "displayName": "北海虾饼",
+      "stationId": "special",
+      "region": "北海",
+      "iconPath": "Art/Dishes/dish_beihaixiabing",
+      "steps": ["mianhu", "xianxia", "youzha", "zhuangpan"],
+      "baseScore": 90,
+      "unlockStage": 3,
+      "cultureDescription": "北海虾饼选用北部湾鲜虾，裹面糊油炸至金黄酥脆，是北海老街的代表小吃。"
+    }
+  ]
+}

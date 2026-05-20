@@ -1,0 +1,16 @@
+{
+  "achievements": [
+    { "id": "first_serve", "displayName": "开门大吉", "description": "首次成功出餐", "iconPath": "Art/Achievements/ach_first_serve", "conditionType": "single", "conditionKey": "totalServed", "conditionValue": 1 },
+    { "id": "busy_combo", "displayName": "忙而不乱", "description": "同屏 3 客时连续交付 3 次", "iconPath": "Art/Achievements/ach_busy_combo", "conditionType": "session", "conditionKey": "busyCombo", "conditionValue": 3 },
+    { "id": "serve_20", "displayName": "摊主老手", "description": "单局服务 20 位顾客", "iconPath": "Art/Achievements/ach_serve_20", "conditionType": "session", "conditionKey": "totalServed", "conditionValue": 20 },
+    { "id": "high_score", "displayName": "生意兴隆", "description": "单局达到 2000 分", "iconPath": "Art/Achievements/ach_high_score", "conditionType": "session", "conditionKey": "score", "conditionValue": 2000 },
+    { "id": "powder_master", "displayName": "粉面师傅", "description": "粉区累计完成 20 次", "iconPath": "Art/Achievements/ach_powder_master", "conditionType": "cumulative", "conditionKey": "craft_powder", "conditionValue": 20 },
+    { "id": "pickle_master", "displayName": "酸嘢达人", "description": "酸嘢区累计完成 15 次", "iconPath": "Art/Achievements/ach_pickle_master", "conditionType": "cumulative", "conditionKey": "craft_pickle", "conditionValue": 15 },
+    { "id": "rice_master", "displayName": "饭香四溢", "description": "饭区累计完成 15 次", "iconPath": "Art/Achievements/ach_rice_master", "conditionType": "cumulative", "conditionKey": "craft_rice", "conditionValue": 15 },
+    { "id": "special_master", "displayName": "特色掌柜", "description": "特色区累计完成 15 次", "iconPath": "Art/Achievements/ach_special_master", "conditionType": "cumulative", "conditionKey": "craft_special", "conditionValue": 15 },
+    { "id": "perfect_10", "displayName": "零失误出餐", "description": "连续 10 次正确制作", "iconPath": "Art/Achievements/ach_perfect_10", "conditionType": "session", "conditionKey": "perfectStreak", "conditionValue": 10 },
+    { "id": "no_waste", "displayName": "零浪费一局", "description": "单局无废品丢弃", "iconPath": "Art/Achievements/ach_no_waste", "conditionType": "session", "conditionKey": "wasteDiscardCount", "conditionValue": 0 },
+    { "id": "stable_run", "displayName": "稳中求胜", "description": "单局顾客离开不超过 1 人", "iconPath": "Art/Achievements/ach_stable_run", "conditionType": "session", "conditionKey": "customersLeftMax", "conditionValue": 1 },
+    { "id": "full_gallery", "displayName": "八桂味收藏家", "description": "解锁全部菜品图谱", "iconPath": "Art/Achievements/ach_full_gallery", "conditionType": "cumulative", "conditionKey": "unlockedRecipes", "conditionValue": 12 }
+  ]
+}
